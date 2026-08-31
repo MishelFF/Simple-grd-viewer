@@ -1,0 +1,23 @@
+# CMake build artifacts
+build/
+build-*/
+*.autosave
+*.pro.user
+*.pro.user.*
+
+# IDE
+**/.vscode/
+**/.gigacode/
+**/*.iml
+
+# Qt generated
+**/*_qmlcache.qrc
+**/.qmake.stash
+
+# OS
+**/.DS_Store
+**/Thumbs.db
+
+/Set3/*
+/Set4/*
+CMakePresets.json

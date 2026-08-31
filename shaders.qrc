@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/shaders">
+        <file>shaders/vertex.glsl</file>
+        <file>shaders/fragment.glsl</file>
+        <file>shaders/mesh_fragment.glsl</file>
+        <file>shaders/mesh_vertex.glsl</file>
+    </qresource>
+</RCC>
